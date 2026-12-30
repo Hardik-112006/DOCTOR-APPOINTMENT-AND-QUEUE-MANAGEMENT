@@ -1,1 +1,1 @@
-# Apps package
+# management package
