@@ -4,7 +4,7 @@
 
 DoctorQueue is a web-based Doctor Appointment & Queue Management System designed for small clinics to reduce waiting-time uncertainty, manage appointments and walk-ins, and provide real-time queue visibility.
 
-The system connects **patients, receptionists, doctors, and clinic administrators** through a unified appointment and queue management workflow.
+The system connects **patients, receptionists, doctors, and clinic administrators** through a unified appointment and queue management workflow
 
 ---
 
